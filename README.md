@@ -17,7 +17,7 @@ The project reveals the top-performing stores, product categories, hourly demand
 - [How to Reproduce](#how-to-reproduce)
 - [Dependencies](#dependencies)
 - [Project Files](#project-files)
-- [Next Steps](#next-steps)
+  
 
 ---
 
@@ -393,13 +393,7 @@ pip install -r requirements.txt
 
 ---
 
-## Next Steps
 
-- Add **cost data** to compute net margin per store.
-- Perform **basket analysis** to identify common product combinations.
-- Build an **interactive dashboard** with Streamlit or Power BI.
-- Add **monthly trend analysis** for seasonality and inventory planning.
-- Run a **weekend promotion A/B test** to close the weekday/weekend gap.
 
 ---
 
